@@ -2,14 +2,19 @@
 /**
  * Plugin Name: WooCommerce Country Restrict
  * Description: Hides prices and restricts customers from specific countries to local distributors
+ * Plugin URI:  https://github.com/esedic/wc-country-restrict
  * Version: 1.0.0
  * Author: Elvis Sedić
  * Author URI: https://spletodrom.si
  * License: GPL2
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
- * Requires at least: 5.0
- * Requires PHP: 7.2
  * Text Domain: wc-country-restrict
+ * Domain Path: /languages
+ * Requires at least: 5.0
+ * Tested up to: 6.4
+ * Requires PHP: 7.4
+ * Requires Plugins: woocommerce
+ * WC requires at least: 7.0
  */
 
 if (!defined('ABSPATH')) {
